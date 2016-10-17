@@ -1,3 +1,5 @@
+note: the first request will block while libpostal is loaded, a single request was send to the server before testing began in order to ensure we get realistic real-world performance measurements.
+
 ```
 $ git log -1
 commit bb6ee9d20b80d90c5a0927cf68f17abc95904584
