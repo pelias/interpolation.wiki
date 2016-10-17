@@ -1,0 +1,1 @@
+For a detailed breakdown of a sqlite3 database you can download a tool called `sqlite3_analyzer` from [here](http://www.sqlite.org/download.html)
