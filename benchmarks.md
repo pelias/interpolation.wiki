@@ -134,3 +134,60 @@ Percentage of the requests served within a certain time (ms)
   99%    259
  100%    304 (longest request)
 ```
+
+```
+$ ab -c1000 -n1000 "http://localhost:3000/search/geojson?lat=-41.288788&lon=174.766843&number=16&street=glasgow%20street"
+This is ApacheBench, Version 2.3 <$Revision: 1638069 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking localhost (be patient)
+Completed 100 requests
+Completed 200 requests
+Completed 300 requests
+Completed 400 requests
+Completed 500 requests
+Completed 600 requests
+Completed 700 requests
+Completed 800 requests
+Completed 900 requests
+Completed 1000 requests
+Finished 1000 requests
+
+
+Server Software:        
+Server Hostname:        localhost
+Server Port:            3000
+
+Document Path:          /search/geojson?lat=-41.288788&lon=174.766843&number=16&street=glasgow%20street
+Document Length:        190 bytes
+
+Concurrency Level:      1000
+Time taken for tests:   1.063 seconds
+Complete requests:      1000
+Failed requests:        0
+Total transferred:      393000 bytes
+HTML transferred:       190000 bytes
+Requests per second:    940.46 [#/sec] (mean)
+Time per request:       1063.307 [ms] (mean)
+Time per request:       1.063 [ms] (mean, across all concurrent requests)
+Transfer rate:          360.94 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0   25  18.0     29      54
+Processing:   152  477 119.2    468     761
+Waiting:      152  477 119.2    467     761
+Total:        152  502 123.7    495     786
+
+Percentage of the requests served within a certain time (ms)
+  50%    495
+  66%    541
+  75%    569
+  80%    635
+  90%    684
+  95%    700
+  98%    715
+  99%    720
+ 100%    786 (longest request)
+```
