@@ -1,4 +1,25 @@
 ```
+$ git log -1
+commit bb6ee9d20b80d90c5a0927cf68f17abc95904584
+Author: Peter Johnson <insomnia@rcpt.at>
+Date:   Mon Oct 17 12:17:26 2016 +0200
+
+    test: add search tests
+```
+
+```
+$ l /data/address.db /data/planet.bak 
+-rw-rw-r-- 1 peter peter  16G Okt 17 13:01 /data/address.db
+-rw-rw-r-- 1 peter peter 5.6G Okt  6 18:32 /data/planet.bak
+```
+
+```
+$ md5sum /data/address.db /data/planet.bak
+5ce2a43121c470404ca4c57520b73a58  /data/address.db
+b4522c6a351cac8f72d0bd741a411d4f  /data/planet.bak
+```
+
+```
 $ ab -c1 -n1000 "http://localhost:3000/search/geojson?lat=-41.288788&lon=174.766843&number=16&street=glasgow%20street"
 This is ApacheBench, Version 2.3 <$Revision: 1638069 $>
 Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
